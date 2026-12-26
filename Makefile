@@ -40,7 +40,7 @@ DOCKER_BUILD_ARGS = \
   --build-arg RBAC_API_VERSION=$(RBAC_API_VERSION)
 
 # license-gen writes the SBOM files from sbom.json; it needs Go and node_modules (npm ci).
-LICENSEGEN_VERSION ?= v1.0.0
+LICENSEGEN_VERSION ?= v1.0.2
 LICENSEGEN         := go run github.com/Datasance/license-gen/cmd/license-gen@$(LICENSEGEN_VERSION)
 
 .PHONY: default help build push build-iofog build-datasance print-vars sbom sbom-check
